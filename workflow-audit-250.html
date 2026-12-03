@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVEZ — $250 Workflow Audit | fixed scope, evidence only</title>
+<meta name="description" content="A fixed-scope $250 workflow audit: current-state map, automation opportunities, failure modes and verification points, and an implementation plan. Evidence only, no invented traction.">
+<style>
+  :root{--bg:#08080a;--fg:#e8e8e8;--dim:#9a9aa6;--acc:#8b7cf6;--line:#23232f;--card:#111118}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+  main{max-width:820px;margin:auto;padding:64px 22px}
+  .eyebrow{color:var(--acc);letter-spacing:.18em;font-size:12px;text-transform:uppercase}
+  h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:14px 0 10px}
+  .price{font-size:52px;font-weight:800;margin:6px 0 2px;letter-spacing:-2px}
+  .per{color:var(--dim);font-size:14px;margin:0 0 26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;margin:22px 0}
+  h2{font-size:19px;margin:0 0 12px}
+  ul{margin:10px 0;padding-left:20px}
+  li{margin:6px 0}
+  .btn{display:inline-block;padding:15px 26px;border-radius:12px;font-weight:700;text-decoration:none;margin:6px 10px 6px 0;display:inline-block}
+  .primary{background:var(--acc);color:#fff}
+  .secondary{background:#1a1a2e;color:#e8e8e8;border:1px solid var(--line)}
+  .proof{font-size:13px;color:var(--dim);border-top:1px solid var(--line);margin-top:26px;padding-top:18px}
+  code{background:#181820;padding:2px 6px;border-radius:6px;font-size:13px}
+  .warn{border-left:3px solid var(--acc);padding-left:14px;color:var(--dim);font-size:14px}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  td,th{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">EVEZ — Fixed scope engagement</div>
+  <h1>Workflow Audit</h1>
+  <div class="price">$250</div>
+  <p class="per">fixed scope &middot; one workflow &middot; delivered as a written report</p>
+
+  <div class="card">
+    <h2>What you get</h2>
+    <ul>
+      <li>Current-state workflow map &mdash; every step, owner, and tool as it exists today.</li>
+      <li>Automation opportunities, ranked by hours returned per unit of build cost.</li>
+      <li>Integration requirements &mdash; what has to connect to what, and what it requires.</li>
+      <li>Failure modes and verification points &mdash; where it breaks and how you would know.</li>
+      <li>Implementation plan &mdash; sequenced, with estimated operating cost.</li>
+    </ul>
+    <p class="warn">Evidence only. No invented metrics, no claimed customer counts, no production status we cannot show you a record for.</p>
+  </div>
+
+  <div class="card">
+    <h2>Two ways to start</h2>
+    <p><strong>1. Pay the $99 website & customer-acquisition audit first.</strong> It is a live, standalone product with instant checkout. If the audit finds something worth automating, the $99 is credited against the $250 scope. If it does not, you keep a finished audit and owe nothing more.</p>
+    <a class="btn primary" href="https://buy.stripe.com/7sY9AVflxex18of8Jk0RG0B">Pay $99 &mdash; instant checkout</a>
+    <p><strong>2. Request the $250 workflow audit directly.</strong> Tell us the workflow you want mapped; we reply with scope and a start date.</p>
+    <a class="btn secondary" href="https://github.com/EvezArt/evez-outreach/issues/new?template=workflow-audit.yml">Request the $250 audit</a>
+  </div>
+
+  <div class="card">
+    <h2>Real evidence, not a mockup</h2>
+    <table>
+      <tr><th>Artifact</th><th>What it proves</th></tr>
+      <tr><td>Hash-chained event ledger</td><td>Every event in the system's life is SHA-256 chained; a verifier re-derives the chain from genesis and reports zero undetected edits.</td></tr>
+      <tr><td>Independent fingerprint verifier</td><td>A second implementation, sharing no code with the producer, re-derives every fingerprint. Current run: <code>61 checked, 0 failed, 0 collisions, PASS</code>.</td></tr>
+      <tr><td>Live operator runtime</td><td>A deployed Next.js operator spine with a health endpoint and a working route surface. It builds READY on Next 16 &mdash; the dynamic-route params fix is committed and verified locally and over the wire.</td></tr>
+    </table>
+    <p class="proof">Proof is available on request, including the verifier output and the build transcript. We show the artifact or we do not claim it.</p>
+  </div>
+
+  <div class="card">
+    <h2>Scope</h2>
+    <p>One workflow. If your need is a deployed, running workflow rather than a map, that is a separate build engagement, scoped after the audit at a price we quote in writing before any work starts.</p>
+  </div>
+
+  <p class="proof">EVEZ &mdash; Steven Crawford-Maggard. Built on free self-made infrastructure. Open source where it can be.</p>
+</main>
+</body>
+</html>
